@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.soroka52.twa",
+        "sha256_cert_fingerprints": ["9E:F5:8B:73:9F:21:CF:6C:48:09:6F:B2:2B:B5:A9:6D:72:8C:42:BE:32:BD:96:39:FA:4E:33:B2:4D:4E:82:99"]
+      }
+    }]
